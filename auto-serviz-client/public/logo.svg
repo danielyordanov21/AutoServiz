@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">GarageOS auto repair software</title>
+  <desc id="desc">Centered auto repair software logo with a car and wrench icon. The background is transparent.</desc>
+  <g transform="translate(128 56) scale(1.25)">
+    <rect x="0" y="0" width="204" height="204" rx="42" fill="#14283F"/>
+    <path d="M31 97 45 63c3-8 9-12 18-12h43c9 0 15 4 19 12l14 34v35H31z" fill="#F7FAFC"/>
+    <path d="m54 78 8-19c1-3 3-4 6-4h39c3 0 5 1 6 4l8 19z" fill="#35B6A2"/>
+    <path d="M31 98h108" stroke="#14283F" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="56" cy="123" r="11" fill="#14283F"/><circle cx="116" cy="123" r="11" fill="#14283F"/>
+    <path d="M137 44c-9-9-24-9-33 0-7 7-9 17-5 26L65 104a11 11 0 0 0 16 16l34-34c9 4 19 2 26-5 9-9 9-24 0-33l-14 14-10-10z" fill="#35B6A2" stroke="#14283F" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <text x="256" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="-2" fill="#14283F">Garage<tspan fill="#35B6A2">OS</tspan></text>
+  <text x="256" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="3.2" fill="#607386">AUTO REPAIR SOFTWARE</text>
+</svg>

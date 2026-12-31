@@ -1,0 +1,33 @@
+Models{	
+	Appointment{
+		id
+		name - hidden nullable
+		telephone - required
+		carNum - required
+		model/make - nullable
+		notes - nullable
+		status - nullable
+		dateOf - its place in the calendar table / where its written
+			!!drag and drop for changes
+		createdAt - nullable auto
+		updatedAt - nullable auto
+		
+		// if new telephone -> new DB client
+		// if new car number -> new DB car
+	}
+	Car{
+		id
+		carNum - required
+		model/make - nullable
+		notes - nullable
+		VIN(17symbols) - hidden nullable
+	}
+	Client{ 
+		id
+		phone - required
+		name - nullable
+		notes - nullable
+	}
+}
+
+
